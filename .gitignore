@@ -1,0 +1,5 @@
+output/
+input/*.xlsx
+__pycache__/
+*.pyc
+.DS_Store
